@@ -231,7 +231,8 @@ public class MainActivity extends Activity {
 
     private void startAudio() {
         if (visualizer != null) return;
-        if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
+        // Android 5 (the older Fire TV Stick) grants permissions at install time
+        if (android.os.Build.VERSION.SDK_INT >= 23 && checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
             if (!askedPermission) {
                 askedPermission = true;
                 requestPermissions(new String[]{Manifest.permission.RECORD_AUDIO}, REQ_AUDIO);

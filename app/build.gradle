@@ -15,7 +15,7 @@ android {
 
     defaultConfig {
         applicationId 'app.earthrise.visualizer'
-        minSdk 23
+        minSdk 22
         targetSdk 34
         versionCode((System.getenv('VERSION_CODE') ?: '1') as int)
         versionName "1.0.${System.getenv('VERSION_CODE') ?: '0'}"
