@@ -61,3 +61,7 @@ Double-click `Earthrise.cmd` in the project folder. It opens Earthrise in your b
 ## One file for any Windows PC
 
 `node tools/make-windows-file.js` builds `dist/Earthrise.cmd`: a single file with the whole app inside. Copy it to any Windows PC and double-click it; it needs nothing installed (it uses the PowerShell built into Windows), opens Earthrise at http://127.0.0.1:5173/, and has the Spotify Client ID from `.env` filled in. Keep its black window open while using Earthrise. The file contains the Client ID and YouTube key from `.env`, so share it only with people you'd give those to.
+
+## Web link (any browser, nothing to install)
+
+https://jasmehrr.github.io/earthrise-web/ runs Earthrise in any browser: open it, press Connect Spotify, then Agree. It is served free by GitHub Pages from the public repo JASMEHRR/earthrise-web, which holds only the web app. After changing web/, run `node tools/publish-web.js` to update the link. It refuses to publish if a key or token would leave.
