@@ -57,3 +57,7 @@ Some label videos only play on YouTube itself; for those the album cover shows.
 ## On this laptop
 
 Double-click `Earthrise.cmd` in the project folder. It opens Earthrise in your browser at http://127.0.0.1:5173/ (press F11 for full screen). The first time, open the menu, go to Connect, press Connect Spotify and then Agree. Keep the small black window open while you use it. Music videos mostly fall back to the album cover on the laptop, because YouTube blocks label videos on local addresses; they work on the TV.
+
+## One file for any Windows PC
+
+`node tools/make-windows-file.js` builds `dist/Earthrise.cmd`: a single file with the whole app inside. Copy it to any Windows PC and double-click it; it needs nothing installed (it uses the PowerShell built into Windows), opens Earthrise at http://127.0.0.1:5173/, and has the Spotify Client ID from `.env` filled in. Keep its black window open while using Earthrise. The file contains the Client ID and YouTube key from `.env`, so share it only with people you'd give those to.
