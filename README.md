@@ -53,3 +53,7 @@ Settings > Background > Music video plays each song's YouTube video, muted, behi
 - TV app: put it on the `YOUTUBE_API_KEY=` line in `.env`, then save it as the GitHub secret `YOUTUBE_API_KEY` so every build has it.
 
 Some label videos only play on YouTube itself; for those the album cover shows.
+
+## On this laptop
+
+Double-click `Earthrise.cmd` in the project folder. It opens Earthrise in your browser at http://127.0.0.1:5173/ (press F11 for full screen). The first time, open the menu, go to Connect, press Connect Spotify and then Agree. Keep the small black window open while you use it. Music videos mostly fall back to the album cover on the laptop, because YouTube blocks label videos on local addresses; they work on the TV.
